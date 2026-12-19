@@ -1,88 +1,29 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=ML+Engineer+%7C+LLM+Systems;RAG+%7C+Federated+Learning+%7C+Backend+AI;Published+Researcher+%40+ICPCSN+2026;Building+Production-Grade+AI+Systems)](https://git.io/typing-svg)
+<img src="assets/hero.png" alt="Chinmay Patil — AI Engineer" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D4FF,100:0D1117&height=120&section=header&text=Chinmay%20Patil&fontSize=42&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%"/>
+# `> hello_world();`
+### **Chinmay Patil** · AI Engineer
+`Machine Learning` · `GenAI` · `LLM Applications`
 
-<p align="center">
-  <a href="mailto:patilchinmay100@gmail.com"><img src="https://img.shields.io/badge/Gmail-patilchinmay100-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/chinmay-patil-10xyz"><img src="https://img.shields.io/badge/LinkedIn-chinmay--patil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Chinmay-10"><img src="https://img.shields.io/badge/GitHub-Chinmay--10-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Chinmay-10&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
-</p>
+![Role](https://img.shields.io/badge/AI_Engineer-a56cf0?style=for-the-badge&labelColor=1a1030)
+![Paper](https://img.shields.io/badge/IEEE_ICPCSN_2026-Co--author-a56cf0?style=for-the-badge&labelColor=1a1030)
+![Degree](https://img.shields.io/badge/B.E._AI_%26_Data_Science-2026-a56cf0?style=for-the-badge&labelColor=1a1030)
+
+<a href="https://www.linkedin.com/in/chinmay-patil-10xyz"><img src="https://img.shields.io/badge/LinkedIn-Connect-a56cf0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1030"/></a>
+<a href="https://github.com/Chinmay-10?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-a56cf0?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1030"/></a>
+<a href="mailto:patilchinmay100@gmail.com"><img src="https://img.shields.io/badge/Email-patilchinmay100@gmail.com-a56cf0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1030"/></a>
+<img src="https://img.shields.io/badge/Phone-+91_8767061131-a56cf0?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1a1030"/>
 
 </div>
 
 ---
 
-## 🧠 Who I Am
+## ✦ About Me
 
-> **Machine Learning Engineer | LLM Systems & Privacy-Preserving AI**
-> B.E. in AI & Data Science @ New Horizon Institute of Technology & Management, Thane (2022–2026)
+AI Engineer with hands-on experience building **production-grade AI systems**, **Retrieval-Augmented Generation (RAG) platforms**, and **scalable Python backend services**. Experienced in **FastAPI**, **Large Language Models**, **vector databases**, and modern AI frameworks including **LangChain** and **LangGraph**.
 
-AI & Data Science undergraduate with hands-on experience building **production-grade ML systems**, **LLM-based applications**, and **federated learning pipelines**. Skilled in designing end-to-end AI workflows, backend APIs, and scalable inference systems with a focus on **privacy and reproducibility**.
-
-My work spans:
-- 🔍 Retrieval-Augmented Generation (RAG) & LLM Systems
-- 🔒 Privacy-Preserving ML (Federated Learning + Differential Privacy)
-- ⚙️ Backend AI Systems (FastAPI, REST APIs)
-- 📦 Data Pipelines, Vector Retrieval & Production Deployment
-
----
-
-## 💼 Experience
-
-### 🚀 AI Pipeline Engineer Intern — Cosmic Technology Lab
-**Jan 2026 – Present | Mumbai, India**
-
-- Architected a **scalable knowledge pipeline** for AI systems, enabling structured storage, retrieval, and processing for LLM-based applications
-- Designed a **dual-layer data architecture** (SQLite + vector DB) to support high-performance RAG workflows and semantic search
-- Engineered **data processing and deduplication pipelines** using hashing and normalization, improving retrieval accuracy across multi-source data
-- Built **backend APIs and modular pipeline components** in Python for efficient querying, filtering, and production-grade data handling
-
-**Focus:** RAG Systems • Data Pipelines • Backend AI • Retrieval Systems
-
----
-
-## 📄 Research & Publications
-
-### 🏆 Privacy-Preserving Personalized Federated Learning for Intrusion Detection Systems
-> **Accepted at ICPCSN 2026 | Presentation Scheduled**
-
-- Proposed a federated learning framework for intrusion detection under **non-IID data distributions**
-- Implemented **Personalized Federated Learning (PFL)** with differential privacy constraints
-- Achieved **~91% detection accuracy** with improved worst-case client performance
-- Evaluated on **NSL-KDD and CICIDS2017** datasets using multi-client simulation
-
----
-
-## 🔥 Featured Projects
-
-### 🔐 Private AI RAG System
-[![GitHub](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/Chinmay-10/privatai-rag)
-
-> **End-to-end Retrieval-Augmented Generation system for secure, scalable AI applications**
-
-- Built **document ingestion → embedding → retrieval → response pipeline**
-- Integrated **FastAPI backend + Qdrant vector database + local LLM inference**
-- Implemented **JWT authentication + RBAC** for secure, role-based access
-- Dockerized full stack for **reproducible local deployment**
-
-**Stack:** `FastAPI` `Qdrant` `Ollama` `Docker` `Python` `JWT`
-
----
-
-### 🛡️ Federated Intrusion Detection System (FedIDS)
-[![GitHub](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/Chinmay-10/FedIDS-CyberPhysicalSystems)
-
-> **Privacy-preserving ML system for distributed intrusion detection — published research**
-
-- Designed **FedAvg-based distributed training pipeline** for cybersecurity datasets
-- Addressed **non-IID data challenges** and improved model generalization across clients
-- Implemented **Personalized FL with Differential Privacy** constraints
-- Achieved **~91% accuracy** on NSL-KDD & CICIDS2017 — accepted at **ICPCSN 2026**
-
-**Stack:** `PyTorch` `Federated Learning` `Differential Privacy` `Python`
+Co-author of an **IEEE-published research paper** on privacy-preserving Federated Learning for Intrusion Detection Systems.
 
 ---
 
@@ -90,68 +31,100 @@ My work spans:
 
 <div align="center">
 
-**Languages & Core**
+**Languages & Backend**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,fastapi&theme=dark" /><br>
+`Python` · `SQL` · `FastAPI` · `REST APIs` · `Authentication & Authorization`
 
-**AI / ML**
+**Machine Learning & GenAI**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy&theme=dark" /><br>
+`Machine Learning` · `Deep Learning` · `NLP` · `Generative AI` · `LLMs` · `RAG` · `Prompt Engineering`<br>
+`PyTorch` · `TensorFlow` · `Scikit-learn` · `Pandas` · `NumPy`
 
-**Backend & APIs**
+**LLM Frameworks, Agents & Vector DBs**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+`LangChain` · `LangGraph` · `Hugging Face` · `AI Agents` · `Qdrant` · `FAISS` · `Ollama`
 
-**Data & Retrieval**
+**Databases**
 
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" /><br>
+`PostgreSQL` · `MySQL` · `SQLite`
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions&theme=dark" /><br>
+`Docker` · `Git` · `GitHub` · `GitHub Actions` · `CI/CD`
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 💼 Experience
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chinmay-10&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chinmay-10&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" width="40%"/>
-</div>
+**AI Pipeline Engineer Intern** · Cosmic Technology Lab · *Jan 2026 – Jun 2026*
 
----
-
-## 🎯 What I'm Looking For
-
-```python
-target = {
-    "role"     : ["ML Engineer", "AI Engineer", "GenAI Engineer"],
-    "focus"    : ["RAG Systems", "LLMs", "AI Pipelines", "Privacy-Preserving ML"],
-    "strength" : ["Production Systems", "Backend AI", "Published Research"],
-    "location" : "Mumbai | Open to Remote",
-    "ctc"      : "15 LPA"
-}
-```
+- Built scalable AI backend services and REST APIs using Python and FastAPI for production workflows.
+- Designed and optimized RAG pipelines using vector databases and local LLMs.
+- Developed document ingestion, chunking, embedding, and semantic retrieval pipelines for enterprise AI applications.
+- Integrated LLM inference, authentication, and backend automation into production-ready AI systems.
+- Collaborated with cross-functional teams using Git, Docker, and modern software engineering practices.
 
 ---
 
-## 📬 Let's Connect
+## 📂 Featured Projects
 
-<p align="center">
-  <a href="mailto:patilchinmay100@gmail.com"><img src="https://img.shields.io/badge/Email-patilchinmay100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/chinmay-patil-10xyz"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Chinmay-10"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/Chinmay-10/privatai-rag"><img src="assets/project-1.svg" alt="PrivateAI-RAG" width="100%"/></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/Chinmay-10?tab=repositories"><img src="assets/project-2.svg" alt="Adaptive Hybrid Reconciliation Engine" width="100%"/></a>
+</td>
+</tr>
+</table>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D4FF,100:0D1117&height=80&section=footer" width="100%"/>
+<details>
+<summary><b>✦ PrivateAI-RAG — Features & technical highlights</b></summary>
 
-*"I don't just write Python — I build intelligent systems that work in production."*
+<br>
 
-</div>
+- Built a secure multi-tenant Retrieval-Augmented Generation (RAG) platform for enterprise knowledge retrieval.
+- Developed document ingestion, chunking, embedding, indexing, and semantic search pipelines using Qdrant.
+- Integrated local LLMs through Ollama with FastAPI APIs for privacy-preserving document question answering.
+- Implemented JWT authentication, role-based access control (RBAC), and tenant-aware data isolation.
+- Containerized the complete application using Docker for reproducible local deployment.
+
+**Stack:** `Python` `FastAPI` `Qdrant` `Ollama` `Docker`
+
+</details>
+
+<details>
+<summary><b>✦ Adaptive Hybrid Reconciliation Engine — Features & technical highlights</b></summary>
+
+<br>
+
+- Built a hybrid decision engine routing only ambiguous invoice cases to an LLM agent, keeping deterministic logic for the rest.
+- Designed a self-learning loop that promotes validated agent decisions into deterministic rules, cutting repeat LLM calls.
+- Enforced evidence and approval-rate thresholds to block unsafe or unstable patterns from auto-promotion.
+- Shipped REST APIs, a live monitoring dashboard, and audit-logged persistence, backed by 17 passing tests.
+
+**Stack:** `Python` `FastAPI` `LLM Agents` `Rule Learning` `Pytest`
+
+</details>
+
+---
+
+## 📄 Research
+
+**Privacy-Preserving Personalized Federated Learning for Intrusion Detection Systems** · *IEEE ICPCSN 2026*
+
+- Co-authored and presented research on personalized federated learning with Differential Privacy for intrusion detection.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering** — Major in Artificial Intelligence & Data Science  
+New Horizon Institute of Technology and Management, Thane, India · *Nov 2022 – May 2026*
