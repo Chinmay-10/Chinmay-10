@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="Chinmay Patil — AI Engineer" width="100%"/>
-
 # `> hello_world();`
 ### **Chinmay Patil** · AI Engineer · Applied AI & Backend Systems
 **Building AI products beyond prototypes.**  
