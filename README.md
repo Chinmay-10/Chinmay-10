@@ -2,7 +2,7 @@
 
 # `> hello_world();`
 ### **Chinmay Patil** · AI Engineer · Applied AI & Backend Systems
-**Building AI products beyond prototypes.**  
+**Python, LLM applications, and software used by real teams.**  
 `LLM Applications` · `AI Agents` · `MCP` · `Backend Engineering`
 
 ![Role](https://img.shields.io/badge/AI_Engineer-a56cf0?style=for-the-badge&labelColor=1a1030)
@@ -21,7 +21,7 @@
 
 I build **applied AI products, LLM-powered workflows, and reliable backend systems**. My work includes AI-assisted video creation, MCP integrations, secure multi-tenant RAG, and agent-assisted decision systems.
 
-Currently an **AI Engineer Intern at Everymedia Technologies**, working on real-world AI applications and product integrations. I also co-authored research on privacy-preserving federated learning for intrusion detection.
+Currently an **AI Engineer Intern at Everymedia Technologies**, building web and desktop AI tools for media workflows, along with MCP integrations and graphics automation. I also co-authored research on privacy-preserving federated learning for intrusion detection.
 
 ---
 
@@ -32,7 +32,7 @@ Currently an **AI Engineer Intern at Everymedia Technologies**, working on real-
 **Languages & Backend**
 
 <img src="https://skillicons.dev/icons?i=py,fastapi&theme=dark" /><br>
-`Python` · `JavaScript` · `Node.js` · `Express` · `FastAPI` · `REST APIs` · `Authentication & Authorization`
+`Python` · `TypeScript` · `JavaScript` · `Next.js` · `React` · `Electron` · `Node.js` · `Express` · `FastAPI` · `REST APIs` · `Authentication & Authorization`
 
 **Machine Learning & GenAI**
 
@@ -42,7 +42,7 @@ Currently an **AI Engineer Intern at Everymedia Technologies**, working on real-
 
 **LLM Frameworks, Agents & Vector DBs**
 
-`LLM APIs` · `MCP` · `LangChain` · `LangGraph` · `Hugging Face` · `AI Agents` · `Qdrant` · `FAISS` · `Ollama`
+`LLM APIs` · `MCP` · `MCP Apps` · `Whisper` · `Gemma` · `LangChain` · `LangGraph` · `Hugging Face` · `AI Agents` · `Qdrant` · `FAISS` · `Ollama`
 
 **Databases**
 
@@ -52,7 +52,7 @@ Currently an **AI Engineer Intern at Everymedia Technologies**, working on real-
 **DevOps & Tools**
 
 <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions&theme=dark" /><br>
-`Docker` · `Git` · `GitHub` · `GitHub Actions` · `CI/CD`
+`Docker` · `Git` · `GitHub` · `GitHub Actions` · `CI/CD` · `FFmpeg` · `Remotion` · `ONNX`
 
 </div>
 
@@ -60,19 +60,32 @@ Currently an **AI Engineer Intern at Everymedia Technologies**, working on real-
 
 ## 💼 Experience
 
-### AI Engineer Intern · Everymedia Technologies
+### AI / Full-stack Engineer Intern · Everymedia Technologies
 *Oct 2026 – Present · Mumbai*
 
-- Developed **Clipwise**, an AI-assisted video clipping workflow for identifying engaging moments in long-form videos and producing short clips with captions.
-- Explored **MCP integrations** for Claude-connected AI workflows.
-- Contributed to an internal **CRM** using Node.js, Express, React, and MongoDB, including APIs, integrations, and workflow improvements.
-- Worked on an **AI-powered template generation application** and backend integrations.
+Building internal tools for video editing and graphics workflows, spanning web apps, desktop apps, local AI and production operations.
+
+- **Clipwise:** Developed a shared Next.js and Electron application for generating captioned short-form clips from long videos, available on the web and Windows/macOS.
+- Built a **local-first AI pipeline** using Whisper for transcription and Gemma through Ollama for transcript-based clip selection, with Claude-assisted analysis and fallback workflows.
+- Implemented video processing with **yt-dlp, FFmpeg and Remotion**, including vertical reframing, captions and selective rendering.
+- Built an **MCP integration** so editors can work with clips, captions and transcripts from Claude.
+- Worked on desktop updates, job recovery, resumable uploads, diagnostics and administrative monitoring.
+- **Graphics automation:** Built a batch poster workflow using validated templates and computer vision for background removal, face detection and image upscaling, with browser-side processing to reduce unnecessary uploads.
+- **StyleCut:** Developed a Node.js MCP server using MCP Apps to present an interactive design-style picker inside Claude.
+
+*Company-owned applications are described at a high level. Source code and internal operational details are not public.*
+
+### AI Evaluation Task Developer · Parsewave (Contract)
+*Jul 2026*
+
+- Designed challenging but unambiguous model evaluation and training tasks with reference (oracle) solutions.
+- Added realistic constraints and edge cases to reveal genuine model reasoning failures, targeting failure in at least three of five test runs without artificial ambiguity.
 
 ### Technology Development Intern · Cosmic Technology Lab
 *Jan 2026 – Jun 2026 · Remote*
 
 - Developed Python/FastAPI services for AI and document-processing workflows.
-- Worked on RAG pipelines, semantic retrieval, document ingestion, and LLM integrations.
+- Worked on RAG pipelines, semantic retrieval, document ingestion and LLM integrations.
 
 ---
 
@@ -124,9 +137,9 @@ Currently an **AI Engineer Intern at Everymedia Technologies**, working on real-
 
 | Project | Engineering focus |
 | --- | --- |
-| **Clipwise** *(company project)* | AI-assisted video analysis, clip selection, captions, and rendering workflows. |
+| **Clipwise** *(company project)* | Next.js/Electron video clipping tool with local AI, captioning, rendering, MCP integration and recovery workflows. |
 | **MandateGate** | Signed, scoped, expiring payment mandates; Ed25519 verification, replay protection, policy enforcement, and step-up approval. |
-| **Hybrid Reconciliation Agent** | Deterministic invoice checks, LLM judgment for ambiguous cases, confidence-based escalation, audit trails, and learned rules. |
+| **Hybrid Reconciliation Agent** | Deterministic invoice checks, LLM judgment for ambiguous cases, confidence-based escalation, audit trails, and learned rules. |\n| **Graphics Automation** *(company project)* | Template-based poster generation with computer vision, validation and browser-side image processing. |\n| **StyleCut** *(company project)* | MCP server with an interactive design-style picker inside Claude. |
 
 *Company-owned work is described at a high level; proprietary source code is not shared.*
 
